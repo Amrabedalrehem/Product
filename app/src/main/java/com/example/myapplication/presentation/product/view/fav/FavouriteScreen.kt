@@ -35,7 +35,7 @@ fun FavMoviesScreen(
     viewModel: ProductViewModel,
      ) {
     val uiState by viewModel.favourite.collectAsState()
-    viewModel.getAllFavourites()
+
 
     when (val state = uiState) {
         is UiState.Loading -> {

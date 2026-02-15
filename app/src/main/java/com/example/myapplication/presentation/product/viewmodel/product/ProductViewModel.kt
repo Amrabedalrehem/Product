@@ -96,6 +96,7 @@ class ProductViewModel(
 
     init {
         allProducts()
+        getAllFavourites()
     }
 }
 

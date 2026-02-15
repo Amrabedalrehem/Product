@@ -96,6 +96,7 @@ fun ProductDetailsContent(p: ProductEntity,    viewModel: ProductViewModel,
         IconToggleButton(
             checked =p.isFavourite,
             onCheckedChange = { newValue ->
+                viewModel.addFavourites(p)
                 viewModel.updateFavourite(p.id, newValue)
             }
         ) {
